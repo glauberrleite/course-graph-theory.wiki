@@ -1,0 +1,2 @@
+Bem-vindo(a) à wiki do curso de Teoria dos Grafos.
+Esta página serve de agregador para conteúdo da disciplina, além de trazer explicações para códigos trazidos na disciplina e direcionamentos para leituras adicionais.
